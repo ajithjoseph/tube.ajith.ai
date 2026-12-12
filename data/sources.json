@@ -9,6 +9,16 @@
     "channelId": "UCSHZKyawb77ixDdsGog4iWA",
     "name": "Lex Fridman"
   },
+  "latentspace": {
+    "handle": "@LatentSpacePod",
+    "channelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+    "name": "Latent Space"
+  },
+  "nopriors": {
+    "handle": "@NoPriorsPodcast",
+    "channelId": "UCSI7h9hydQ40K5MJHnCrQvw",
+    "name": "No Priors: AI, Machine Learning, Tech, & Startups"
+  },
   "anthropic": {
     "handle": "@anthropic-ai",
     "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -28,6 +38,11 @@
     "handle": "@AndrejKarpathy",
     "channelId": "UCXUPKJO5MZQN11PqgIvyuvQ",
     "name": "Andrej Karpathy"
+  },
+  "yc": {
+    "handle": "@ycombinator",
+    "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
+    "name": "Y Combinator"
   },
   "lenny": {
     "handle": "@LennysPodcast",
