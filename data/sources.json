@@ -44,9 +44,19 @@
     "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
     "name": "Y Combinator"
   },
+  "lenny": {
+    "handle": "@LennysPodcast",
+    "channelId": "UC6t1O76G0jYXOAoYCm153dA",
+    "name": "Lenny's Podcast"
+  },
   "a16z": {
     "handle": "@a16z",
     "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
     "name": "a16z"
+  },
+  "mfm": {
+    "handle": "@MyFirstMillionPod",
+    "channelId": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+    "name": "My First Million"
   }
 }
