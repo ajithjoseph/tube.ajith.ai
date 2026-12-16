@@ -34,6 +34,11 @@
     "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
     "name": "Google DeepMind"
   },
+  "karpathy": {
+    "handle": "@AndrejKarpathy",
+    "channelId": "UCXUPKJO5MZQN11PqgIvyuvQ",
+    "name": "Andrej Karpathy"
+  },
   "yc": {
     "handle": "@ycombinator",
     "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
